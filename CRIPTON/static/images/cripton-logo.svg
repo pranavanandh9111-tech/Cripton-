@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dffcff"></stop>
+      <stop offset=".45" stop-color="#42eaff"></stop>
+      <stop offset="1" stop-color="#0875d8"></stop>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M100 8 L174 49 L174 137 L100 192 L26 137 L26 49 Z" fill="#06162c" stroke="url(#metal)" stroke-width="5"></path>
+  <path d="M100 24 L158 57 L158 128 L100 169 L42 128 L42 57 Z" fill="none" stroke="#168cff" stroke-width="2"></path>
+  <path d="M100 45 L139 67 L139 119 L100 143 L61 119 L61 67 Z" fill="#0a2746" stroke="#42eaff" stroke-width="3"></path>
+  <path d="M75 83 L100 67 L125 83 L125 111 L100 127 L75 111 Z" fill="#0b3b65" stroke="url(#metal)" stroke-width="3"></path>
+  <path d="M100 77 L116 94 L100 111 L84 94 Z" fill="#42eaff" filter="url(#glow)"></path>
+  <path d="M100 12 V34 M100 166 V188 M30 50 L48 60 M170 50 L152 60" stroke="#42eaff" stroke-width="3" stroke-linecap="round"></path>
+</svg>
